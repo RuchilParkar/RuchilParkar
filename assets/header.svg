@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Ruchil Parkar, Electronics and Computer Science engineering student">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.trace{fill:none;stroke:#21302b;stroke-width:3}
+.pulse{fill:none;stroke:#7ee2b8;stroke-width:3;stroke-linecap:round;stroke-dasharray:7 93;animation:run 4.2s linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>
+<rect width="1200" height="340" rx="18" fill="#0d1117"/>
+<path d="M1200 62H1040L1000 102H890" class="trace"/><path d="M1200 98H1062L1022 138H940" class="trace"/><path d="M1200 242H1070L1020 192H905" class="trace"/><path d="M1200 278H1030L985 233H860" class="trace"/><path d="M960 0V34L920 74H830" class="trace"/><path d="M1090 340V322L1068 300" class="trace"/><path d="M1200 62H1040L1000 102H890" class="pulse" pathLength="100" style="animation-delay:-0.0s"/><path d="M1200 98H1062L1022 138H940" class="pulse" pathLength="100" style="animation-delay:-0.7s"/><path d="M1200 242H1070L1020 192H905" class="pulse" pathLength="100" style="animation-delay:-1.4s"/><path d="M1200 278H1030L985 233H860" class="pulse" pathLength="100" style="animation-delay:-2.0999999999999996s"/><path d="M960 0V34L920 74H830" class="pulse" pathLength="100" style="animation-delay:-2.8s"/><path d="M1090 340V322L1068 300" class="pulse" pathLength="100" style="animation-delay:-3.5s"/><circle cx="890" cy="102" r="7" fill="#0d1117" stroke="#d9925b" stroke-width="2.5"/><circle cx="940" cy="138" r="7" fill="#0d1117" stroke="#d9925b" stroke-width="2.5"/><circle cx="905" cy="192" r="7" fill="#0d1117" stroke="#d9925b" stroke-width="2.5"/><circle cx="860" cy="233" r="7" fill="#0d1117" stroke="#d9925b" stroke-width="2.5"/><circle cx="830" cy="74" r="7" fill="#0d1117" stroke="#d9925b" stroke-width="2.5"/><circle cx="1068" cy="300" r="7" fill="#0d1117" stroke="#d9925b" stroke-width="2.5"/>
+<text x="72" y="82" class="mono" font-size="22" letter-spacing="4" fill="#d9925b">ELECTRONICS × COMPUTER SCIENCE</text>
+<text x="68" y="174" class="sans" font-size="86" font-weight="700" letter-spacing="-2" fill="#f0f6fc">Ruchil Parkar</text>
+<text x="72" y="224" class="sans" font-size="29" fill="#9aa7b4">Full-stack apps, AI agents and interactive worlds.</text>
+<path d="M72 292h34v-18h22v18h18v-18h40v18h46v-18h18v18h22v-18h22v18h30v-18h34v18h16v-18h20v18h40" fill="none" stroke="#7ee2b8" stroke-width="2.5" opacity=".8"/>
+</svg>
