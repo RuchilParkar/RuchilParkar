@@ -13,6 +13,7 @@ Full-stack	Building web applications end to end
 Games	Exploring game development with Unreal Engine
 Design	UI/UX and modern web experiences
 Toolbox
+
 <p>
   <img src="https://skillicons.dev/icons?i=ts,py,cpp,react,nextjs,nodejs,tailwind,threejs,postgres,supabase,figma,blender&theme=dark&perline=12" alt="TypeScript, Python, C++, React, Next.js, Node.js, Tailwind CSS, Three.js, PostgreSQL, Supabase, Figma, Blender" />
 </p>
