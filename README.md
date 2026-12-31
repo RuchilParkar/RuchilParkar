@@ -1,4 +1,5 @@
 <img src="./assets/header.svg" width="100%" alt="Ruchil Parkar, Electronics and Computer Science engineering student" />
+
 <p align="center">
   <a href="https://linkedin.com/in/ruchilparkar">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://medium.com/@ruchilparkar">Medium</a>&nbsp;&nbsp;·&nbsp;&nbsp;
@@ -6,6 +7,7 @@
   <a href="mailto:omparkar2005@gmail.com">Email</a>
 </p>
 <br />
+
 I'm a B.Tech student in Electronics & Computer Science who likes taking an idea all the way to something you can use: a web app, an automation, a game, an interface.
 Focus	What I'm doing
 AI engineering	Experimenting with agentic AI, LLMs and workflow automation
@@ -17,9 +19,11 @@ Toolbox
 <p>
   <img src="https://skillicons.dev/icons?i=ts,py,cpp,react,nextjs,nodejs,tailwind,threejs,postgres,supabase,figma,blender&theme=dark&perline=12" alt="TypeScript, Python, C++, React, Next.js, Node.js, Tailwind CSS, Three.js, PostgreSQL, Supabase, Figma, Blender" />
 </p>
+
 <details>
 <summary><b>Everything else I work with</b></summary>
 <br />
+  
 Area	Tools
 Languages	JavaScript · Java · Kotlin · C · PowerShell · HTML · CSS · Markdown
 Web & mobile	Express · Django · Flask · .NET · React Native · Flutter · Vite · WebGL
